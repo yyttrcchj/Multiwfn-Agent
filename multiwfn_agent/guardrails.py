@@ -546,7 +546,7 @@ def _parse_molden(text: str) -> tuple[dict[str, Any], list[str]]:
             if len(tokens) == 2 and all(len(x) < 40 for x in tokens):
                 md["method"], md["basis"] = tokens
                 break
-    if re.search(r"\bECP\b|effective core", text[:mo_match.start()], re.I) or "ecp" in " ".join(lines[:8]).lower():
+    if re.search(r"\bECP\b|effective core|^\[pseudo\]", text[:mo_match.start()], re.I | re.M) or "ecp" in " ".join(lines[:8]).lower():
         md["has_ecp"] = True
     issues: list[str] = []
     _molden_consistency(md, issues)
@@ -754,6 +754,11 @@ def _parse_orca_log(text: str) -> dict[str, Any]:
     info["termination_verified"] = info["termination"] == "normal"
     if info.get("method"):
         info["method_class"] = _method_class(info["method"])
+    if re.search(r"ECP PARAMETER INFORMATION|core charge reduced due to ECP", text, re.I):
+        info["has_ecp"] = True
+    if info.get("job_type") in ("opt", "ts-opt") and re.search(r"THE OPTIMIZATION DID NOT CONVERGE|OPTIMIZATION HAS NOT CONVERGED", text, re.I):
+        info["optimization_converged"] = False
+        warnings.append("ORCA optimization did not converge despite normal process termination")
     if info.get("method_class") == "semiempirical":
         warnings.append("upstream log declares a semiempirical method: screening-only, never quantitative")
     info["warnings"] = warnings

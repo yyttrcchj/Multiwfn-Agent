@@ -10,7 +10,7 @@ This file summarizes software validation. Raw calculation evidence, internal rep
 - pytest: 9.2.0
 - Native target: Multiwfn 2026.12.3 noGUI
 
-The isolated software release tree passed **204 tests with one optional skip**. The skipped test is a native C2 bond-metrics integration requiring a large private wavefunction; unit tests and the small licensed fixture tests passed. The complete authors' evidence tree had a broader test selection, but those counts and raw artifacts are not part of this software release.
+The isolated software release tree passed **205 tests with one optional skip**. The skipped test is a native C2 bond-metrics integration requiring a large private wavefunction; unit tests and the small licensed fixture tests passed. The current complete development regression suite, including the post-benchmark guardrail regression, passed **330 tests**.
 
 The default CLI was also tested without Typer and FastMCP. Console and module help return usage text; invalid commands return nonzero status; missing native binaries produce a structured error rather than false success.
 
@@ -27,7 +27,7 @@ The frozen `release-20261206T1030Z` benchmark passed:
 
 The summary and manifest are under `benchmark/v2/results/release-20261206T1030Z/`. Per-task raw run directories are omitted. An independent audit in the authors' complete evidence archive passed 526 checks.
 
-These are engineering conformance measurements, not chemical-accuracy or LLM-performance results.
+These are engineering conformance measurements, not chemical-accuracy or LLM-performance results. The run is a frozen v0.1.0 snapshot; the v0.1.1 maintenance changes postdate it and are covered by a separate regression test.
 
 ## Scientific boundaries
 

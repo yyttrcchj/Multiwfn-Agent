@@ -551,3 +551,29 @@ class UpstreamLogProvenanceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_molden_pseudo_ecp_and_orca_unconverged_opt(tmp_path):
+    """Molden [Pseudo] sections must set has_ecp=True and ORCA unconverged Opt logs must emit a warning."""
+    from multiwfn_agent import guardrails
+    molden = tmp_path / "ecp.molden"
+    molden.write_text(
+        "[Molden Format]\n[Title]\n Molden file created by orca_2mkl\n[Atoms] AU\n"
+        "I 1 53 0.0 0.0 0.0\nI 2 53 0.0 0.0 5.2\n[Pseudo]\nI 1 25\nI 2 25\n"
+        "[GTO]\n1 0\ns 1 1.0\n 1.0 1.0\n\n[MO]\nSym= 1a\nEne= -0.5\nSpin= Alpha\nOccup= 2.0\n1 1.0\n",
+        encoding="utf-8",
+    )
+    info = guardrails.inspect_wavefunction(str(molden))
+    assert info["has_ecp"] is True
+
+    orca_log = tmp_path / "unconv.out"
+    orca_log.write_text(
+        "Program Version 6.1.1\n| 1> ! r2SCAN-3c Opt\nTotal Charge Charge .... 0\nMultiplicity Mult .... 1\n"
+        "Number of atoms .... 2\nECP PARAMETER INFORMATION\nTHE OPTIMIZATION DID NOT CONVERGE\n"
+        "****ORCA TERMINATED NORMALLY****\n",
+        encoding="utf-8",
+    )
+    parsed = guardrails.inspect_wavefunction(str(molden), upstream_log=str(orca_log))['upstream_log']
+    assert parsed.get("has_ecp") is True
+    assert parsed.get("optimization_converged") is False
+    assert any("did not converge" in w.lower() for w in parsed.get("warnings", []))

@@ -2,7 +2,7 @@
 
 A narrow, auditable Python interface for **Multiwfn 2026.12.3** wavefunction post-processing.
 
-Version 0.1.0 exposes three analyses through a shared execution core, a command-line interface, and an optional MCP server:
+Version 0.1.1 exposes three analyses through a shared execution core, a command-line interface, and an optional MCP server:
 
 | Analysis | Delivered result |
 |---|---|
@@ -45,7 +45,7 @@ python -m pip install '.[cli,mcp]'
 Or install the tested wheel from the GitHub release:
 
 ```bash
-python -m pip install multiwfn_agent-0.1.0-py3-none-any.whl
+python -m pip install multiwfn_agent-0.1.1-py3-none-any.whl
 ```
 
 ## Configure and run
@@ -92,7 +92,7 @@ The wrapper is independent of the native build. To reproduce the tested local na
 - [Build instructions](docs/build.md)
 - [Benchmark protocol](docs/benchmark-protocol.md)
 - [Validation summary](docs/validation.md)
-- [Release notes](docs/release-notes-v0.1.0.md)
+- [Release notes](docs/release-notes-v0.1.1.md)
 - [Release scope](docs/release-scope.md)
 
 ## Licensing and citation

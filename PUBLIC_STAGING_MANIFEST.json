@@ -2,18 +2,18 @@
   "schema_version": "2.0",
   "status": "SOFTWARE-ONLY RELEASE — PRIVATE DEVELOPMENT REPOSITORY",
   "scope": "Code, tests, small licensed examples, benchmark definitions/summary and build/install metadata only.",
-  "file_count": 97,
-  "total_bytes": 5813381,
+  "file_count": 98,
+  "total_bytes": 5773046,
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 772,
-      "sha256": "9531a8962570cb89b0a96943e635f0c4958d28a9b4799990d0f936dd903577a2"
+      "bytes": 862,
+      "sha256": "4e70ba93c4b6a5ae4c7df8fa310d918ba440dd575c52404e66adeadb968295eb"
     },
     {
       "path": "CITATION.cff",
       "bytes": 527,
-      "sha256": "5c6d1f0fb97ac983c651b13a0ff609732d51969dc28b9820b6ed87528b7059e7"
+      "sha256": "13137bc4a8f8ca4628829aa7ab839022c42318094febafd280decc924ee5fdf5"
     },
     {
       "path": "LICENSE",
@@ -43,7 +43,7 @@
     {
       "path": "README.md",
       "bytes": 5212,
-      "sha256": "d0e2e48dbfb5ca74689a0bb7816aeb2f9bde314b1d628c710c7f30156adf62b7"
+      "sha256": "66ec966d406b20dbbeeccfdeae179c227c8733ee47b02b55c7d78aaace95e019"
     },
     {
       "path": "benchmark/README.md",
@@ -211,14 +211,14 @@
       "sha256": "ee5402a1101a5fb8bd069d54e8b402ef06b74115bafe0807cd17f12f463fb460"
     },
     {
-      "path": "build/dist/multiwfn_agent-0.1.0-py3-none-any.whl",
-      "bytes": 122694,
-      "sha256": "750d805ac57d3d6ddeaa9a29db0d3ac6cc329df00f9abdfef308a3b7a3f8fd46"
+      "path": "build/dist/multiwfn_agent-0.1.1-py3-none-any.whl",
+      "bytes": 111915,
+      "sha256": "5a598f8b2c504daadd227f3292bba991138ce87b06db609028ba86bb88827113"
     },
     {
-      "path": "build/dist/multiwfn_agent-0.1.0.tar.gz",
-      "bytes": 173985,
-      "sha256": "f45deea91a8209a4beb210f61ff4e3b16a493ec1e1ce5c5fcd08d32aa6adfdb9"
+      "path": "build/dist/multiwfn_agent-0.1.1.tar.gz",
+      "bytes": 140904,
+      "sha256": "b448fd56704f3fa5e9735dc11bc99f7615ac4a811e444ec5d50c511f920bc316"
     },
     {
       "path": "build/numerical_smoke.py",
@@ -261,14 +261,19 @@
       "sha256": "57fa99e64ae9d728d080e213d3074b2e310050a93cd6b0d627219d95d6f4304a"
     },
     {
+      "path": "docs/release-notes-v0.1.1.md",
+      "bytes": 1465,
+      "sha256": "e47e8d711c36029b135a176595169914ee5e2610d30d215a0ef6dc518ae546b7"
+    },
+    {
       "path": "docs/release-scope.md",
-      "bytes": 1062,
-      "sha256": "2d2ccea6c346897944ae9b4fb609ab3070cf3dead299be7592b9bc9a37a89014"
+      "bytes": 1163,
+      "sha256": "d1a0c3b2d4dad76b74914dbd48603030017e61f04bfef07402ef79113c0b59d8"
     },
     {
       "path": "docs/validation.md",
-      "bytes": 2400,
-      "sha256": "5b14821ba1f20de3b80d54dc06fa916d43d9632adbece3e64a7d0fb456f0229a"
+      "bytes": 2511,
+      "sha256": "a46f9035cd98f536d5b27ad38dd02b07516c1b415bd763b7a557b224485f543d"
     },
     {
       "path": "examples/CO.fch",
@@ -322,8 +327,8 @@
     },
     {
       "path": "multiwfn_agent/guardrails.py",
-      "bytes": 83287,
-      "sha256": "6a94a8a338dc51be9593fb8dfb4e724dcc7be8012c35c460cef69e10c5656de3"
+      "bytes": 83717,
+      "sha256": "1b438725725ad39af0719a1e88f673cf7f4120350672dba33ab20cebd37267f6"
     },
     {
       "path": "multiwfn_agent/igmh.py",
@@ -358,7 +363,7 @@
     {
       "path": "pyproject.toml",
       "bytes": 706,
-      "sha256": "735f8aa82baa231a87317b485c1652356d51db9458d178a64e8d4206b54886bd"
+      "sha256": "352c31b750e38365eaebf7c6cabf95c847e09447df7f7896bab2370633fb82a0"
     },
     {
       "path": "scripts/build_multiwfn.sh",
@@ -377,8 +382,8 @@
     },
     {
       "path": "scripts/stage_public_release.py",
-      "bytes": 5880,
-      "sha256": "7223f7847e9e49f5ba6960541ab5db1e57bb691ce3606abb34c3ef98d395dcab"
+      "bytes": 5912,
+      "sha256": "02256526eeb154aa188aba0619cacd09046127d02932c6797e7ebde70ae3fc98"
     },
     {
       "path": "tests/test_alie.py",
@@ -402,8 +407,8 @@
     },
     {
       "path": "tests/test_guardrails.py",
-      "bytes": 29874,
-      "sha256": "ea819eef33007db1084bd10e2453f7d799ca9a855de57e36cf547abe1b3ab676"
+      "bytes": 31170,
+      "sha256": "1a1654987432c22d0781383334a4574bcc03f1f4cbf9838cefa24b36dd099469"
     },
     {
       "path": "tests/test_igmh.py",

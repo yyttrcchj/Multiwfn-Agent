@@ -13,4 +13,4 @@ It excludes:
 
 The complete evidence remains in the authors' separate internal archive. Some frozen benchmark metadata and authentic engine-log fixtures retain original execution paths as provenance; those paths do not indicate that the referenced files are distributed here.
 
-The repository is private during development. Public access, immutable release tagging and archival DOI are separate steps. The `v0.1.0` release contains wheel and sdist assets only.
+The repository is private during development. Public access, immutable release tagging and archival DOI are separate steps. Release assets are limited to Python wheels and source distributions; manuscripts, Supporting Information, raw calculations and internal archives are excluded.
