@@ -1,0 +1,56 @@
+--- build/pristine/Makefile.orig	2026-12-06 15:18:36.477299476 +0800
++++ Multiwfn_2026.12.3_src_Linux/Makefile	2026-12-06 15:29:58.543122097 +0800
+@@ -1,9 +1,9 @@
+ SIMD = -msse3
+ DISDIAG = -diag-disable 8290,8291,6371,10316,6178,6916,7416,5268,7342,7373,5120,5144,5082,5112,2554,5183,6182,7352
+-OPT = -O2 -qopenmp -qopenmp-link=static -threads -qopt-matmul $(SIMD) $(DISDIAG) -fpscomp logicals -fpp -mkl -static-intel -DINTEL_MKL -stand f08
+-OPT1 = -O1 -qopenmp -qopenmp-link=static -threads $(SIMD) $(DISDIAG) -fpscomp logicals -fpp -mkl -static-intel -DINTEL_MKL -stand f08
++OPT = -O2 -qopenmp -qopenmp-link=static -threads -qopt-matmul $(SIMD) $(DISDIAG) -fpp -mkl -static-intel -DINTEL_MKL -stand f08
++OPT1 = -O1 -qopenmp -qopenmp-link=static -threads $(SIMD) $(DISDIAG) -fpp -mkl -static-intel -DINTEL_MKL -stand f08
+ #Options in the next line is for debugging purpose
+-#OPT = -O0 -qopenmp -qopenmp-link=static -threads $(DISDIAG) -fpscomp logicals -fpp -mkl -static-intel -DINTEL_MKL -stand f08 -debug all -g -traceback -check all -fstack-protector
++#OPT = -O0 -qopenmp -qopenmp-link=static -threads $(DISDIAG) -fpp -mkl -static-intel -DINTEL_MKL -stand f08 -debug all -g -traceback -check all -fstack-protector
+ 
+ LIB_base = 
+ LIB_GUI = $(LIB_base) ./dislin_d-11.0.a -lXm -lXt -lX11 -lGL
+@@ -70,7 +70,7 @@
+ #Define modules that used by other files
+ 
+ dislin.mod : dislin_d.f90
+-	$(FC) $(OPT) -c dislin_d.f90
++	$(FC) $(OPT) -c dislin_d.f90 -o dislin.mod.o
+ 
+ define.o : define.f90 dislin.mod
+ 	$(FC) $(OPT) -c define.f90
+@@ -132,7 +132,7 @@
+ 	$(CC) -c ext/no2F2.c -o no2F2.c.o
+ 
+ noGUI/dislin_d_empty.o : noGUI/dislin_d_empty.f90
+-	$(FC) $(OPT) -c noGUI/dislin_d_empty.f90 -o noGUI/dislin_d_empty.o -diag-disable 6178,6843
++	$(FC) $(OPT) -c noGUI/dislin_d_empty.f90 -o noGUI/dislin_d_empty.o
+ 
+ #Others
+ 
+@@ -254,13 +254,13 @@
+ # Pure libreta files for ESP
+ 
+ hrr_012345.o: ${LIBRETAPATH}/hrr_012345.f90
+-	$(FC) $(OPT) -no-ip -diag-disable 6843 $(SIMD) -c ${LIBRETAPATH}/hrr_012345.f90
++	$(FC) $(OPT) $(SIMD) -c ${LIBRETAPATH}/hrr_012345.f90
+ 
+ ean.o: ${LIBRETAPATH}/ean.f90 hrr_012345.o eanvrr_012345.o boysfunc.o ${LIBRETAPATH}/ean_data1.h ${LIBRETAPATH}/ean_data2.h
+ 	$(FC) $(OPT) -c ${LIBRETAPATH}/ean.f90
+ 
+ eanvrr_012345.o: ${LIBRETAPATH}/eanvrr_012345.f90 boysfunc.o
+-	$(FC) $(OPT) -no-ip -c ${LIBRETAPATH}/eanvrr_012345.f90
++	$(FC) $(OPT) -c ${LIBRETAPATH}/eanvrr_012345.f90
+ 
+ boysfunc.o: ${LIBRETAPATH}/boysfunc.f90 ${LIBRETAPATH}/boysfunc_data1.h
+ 	$(FC) $(OPT) -c ${LIBRETAPATH}/boysfunc.f90
+@@ -277,5 +277,5 @@
+ 
+ # Fortran-xlib interface
+ xlib.o: ext/xlib.f90
+-	$(FC) $(OPT) -fpscomp logicals -c ext/xlib.f90
++	$(FC) $(OPT) -c ext/xlib.f90
+ 

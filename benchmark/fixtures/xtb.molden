@@ -1,0 +1,12 @@
+[Title]
+GFN2-xTB/STO-3G screening fixture
+[Atoms]
+Angstrom
+ C 1 6 0.0 0.0 0.0
+ O 2 8 1.2 0.0 0.0
+[MO]
+ Sym= 1
+ Ene= -1.0
+ Spin= Alpha
+ Occup= 2.0
+  1 1 1 1

@@ -1,0 +1,713 @@
+{
+  "schema_version": "2.0",
+  "run_id": "release-20261206T1030Z",
+  "created_utc": "2026-12-06T10:29:45.494986+00:00",
+  "tasks_sha256": "50c832208a36f9d15d14a7b19724850e6dd449c584f53a55be0e8e2483ae1c66",
+  "runner_sha256": "b3304d7c4d545ca516ef5dc29c7cc5cae0f0f82dbef9991ece3b60646a4439af",
+  "binary": {
+    "path": "/home/dell/calculate/ytz/multiwfn/Multiwfn_2026.12.3_bin_Linux_noGUI/Multiwfn_noGUI",
+    "sha256": "8f12724dc702fa3fcd33f30514614dfef7933899303656af5ade3dab953eb628",
+    "bytes": 40492185,
+    "version": {
+      "version": "2026.12.3",
+      "binary_path": "/home/dell/calculate/ytz/multiwfn/Multiwfn_2026.12.3_bin_Linux_noGUI/Multiwfn_noGUI",
+      "binary_sha256": "8f12724dc702fa3fcd33f30514614dfef7933899303656af5ade3dab953eb628",
+      "binary_bytes": 40492185,
+      "build_fingerprint": "119f8e5bba719224"
+    }
+  },
+  "source": {
+    "files": [
+      {
+        "path": "multiwfn_agent/__init__.py",
+        "sha256": "3f0846d5fbc844a31b244afca50dbe8da867be87b24dd96e9378b94e57fd6a81",
+        "bytes": 316
+      },
+      {
+        "path": "multiwfn_agent/__main__.py",
+        "sha256": "f9b647ed4aae542e43de44c7dd74d8011fc69100a47ff0a5b1f881562ea55e3a",
+        "bytes": 111
+      },
+      {
+        "path": "multiwfn_agent/alie.py",
+        "sha256": "52cf5b205a01d5557131a576d943ed76d53e4a0bcde7f6e2d96ab51dc18dab9f",
+        "bytes": 35537
+      },
+      {
+        "path": "multiwfn_agent/backends.py",
+        "sha256": "bb3c309b158375d65182e0690f9a3ecb8f0c71396d848878d4414b4a6bce81bf",
+        "bytes": 33337
+      },
+      {
+        "path": "multiwfn_agent/bond_metrics.py",
+        "sha256": "f71b7348ae63e10ff48ecbf979ad88fed2d0c2201331e174559b4f1cb9b85a59",
+        "bytes": 20242
+      },
+      {
+        "path": "multiwfn_agent/cli.py",
+        "sha256": "adeb21d7aa3f8027039a83693a2e7d741120b01ddf31fcff8351d45010e632d6",
+        "bytes": 36622
+      },
+      {
+        "path": "multiwfn_agent/conformer.py",
+        "sha256": "83cdbe0ca5a1f8df3a6fc2973bff2dab6be88f6fe4362c8f77357c4ef8a3a71c",
+        "bytes": 30844
+      },
+      {
+        "path": "multiwfn_agent/guardrails.py",
+        "sha256": "6a94a8a338dc51be9593fb8dfb4e724dcc7be8012c35c460cef69e10c5656de3",
+        "bytes": 83287
+      },
+      {
+        "path": "multiwfn_agent/igmh.py",
+        "sha256": "706f51fe88fd80c988d815b167937519b10b43b56310bff18f98fbc51ffd3d21",
+        "bytes": 37157
+      },
+      {
+        "path": "multiwfn_agent/mcp_server.py",
+        "sha256": "c05e92d296f9c9887ada367d90ff7e6b3c2619b095eede86e114879efac620f1",
+        "bytes": 7823
+      },
+      {
+        "path": "multiwfn_agent/parsers.py",
+        "sha256": "89520a1b2d5bf8f3eca504e0dae964895c33f74d65dc9bd37d925a8c10d6a68f",
+        "bytes": 34173
+      },
+      {
+        "path": "multiwfn_agent/provenance.py",
+        "sha256": "e5b9c6765f289bae79f6a418caa011108b8dc137f131fb6a4f012f7588b183f0",
+        "bytes": 26861
+      },
+      {
+        "path": "multiwfn_agent/reactivity.py",
+        "sha256": "4af79141aa1706501c79ba2de40bc8108d08a3b3ffed7e2fff4e65e70d58e2b6",
+        "bytes": 41673
+      },
+      {
+        "path": "multiwfn_agent/runner.py",
+        "sha256": "1cfc76c6ce0ae7927c781d2dd14aa2fe37b94d64bfc3ca2129b01644a3e3c433",
+        "bytes": 26042
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/__init__.cpython-312.pyc",
+        "sha256": "343f746b95d471506e7a6902b1fbe57dbd2efecc9ff2f40b09a09f763916b1a5",
+        "bytes": 372
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/__init__.cpython-36.pyc",
+        "sha256": "bff043c0c1ce2abac26c52af378996c630109cf6ed8ea6d99447e52199023dbe",
+        "bytes": 424
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/__main__.cpython-312.pyc",
+        "sha256": "b8ba86a86284d7948eef1b2f2ea7548add699a2d67c02d5d5c93cb040a105534",
+        "bytes": 279
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/alie.cpython-312.pyc",
+        "sha256": "62610964c780b054c9c6cb26222b0482dac5d9f602d832bc20608618f49451fd",
+        "bytes": 40555
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/backends.cpython-312.pyc",
+        "sha256": "560b847f1e2511738b6cd1ca806a9d5ec8cdf7e3d06cddb3a5b2ff84d8c29528",
+        "bytes": 39010
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/bond_metrics.cpython-312.pyc",
+        "sha256": "c910ad5f6fb8230af003e6fac1701a5de7dd2299c1a3b770069003bfdbd75b82",
+        "bytes": 29810
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/cli.cpython-312.pyc",
+        "sha256": "7453898325662569f5f1cff2d9778d373f10b5f0457ae49baaca49518475aa24",
+        "bytes": 47849
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/conformer.cpython-312.pyc",
+        "sha256": "e049060faa474b348b664f8517f9be556b782e59b17b089afefd89d178375e69",
+        "bytes": 37983
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/guardrails.cpython-312.pyc",
+        "sha256": "13e6dc1f9bd7c55299d442c1dc743deea25c53aa884860b2fa304ea3ac771ad0",
+        "bytes": 100923
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/igmh.cpython-312.pyc",
+        "sha256": "15ccf3449ae60ceeb0775a29ab7c07a1603212312ce8bb843d653d3e9c5099eb",
+        "bytes": 48433
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/mcp_server.cpython-312.pyc",
+        "sha256": "87faab2a0b2c68b0a43339d0d6481e7b9b40031d8b3a24427a105bbb6695feeb",
+        "bytes": 9123
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/parsers.cpython-312.pyc",
+        "sha256": "145cc0cf0ae48d8898236f94a3bc8c8c63a68d6c09103c058499325e03ef2a00",
+        "bytes": 40350
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/provenance.cpython-312.pyc",
+        "sha256": "96e3f5d94f1405791b33f3d7981e753a7fdf8e24c5c07aba74114de3e90184eb",
+        "bytes": 34427
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/reactivity.cpython-312.pyc",
+        "sha256": "5b663b3b500e7334e3e29d6c7a84e7a508b792ab3195fa1dc24dfe86853f4e2e",
+        "bytes": 50973
+      },
+      {
+        "path": "multiwfn_agent/__pycache__/runner.cpython-312.pyc",
+        "sha256": "34337a5276e18d71209fab3eede40c8c632e240a619cd9da6adfcaab6faec0cb",
+        "bytes": 32635
+      }
+    ],
+    "tree_sha256": "4dd287907ea89e85ec11b2389d0d8a79fc1e03121a5a14756fa0195ab7c00a28"
+  },
+  "source_stable_during_run": true,
+  "files": [
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/Multiwfn_2026.12.3_bin_Linux_noGUI/Multiwfn_noGUI",
+      "sha256": "8f12724dc702fa3fcd33f30514614dfef7933899303656af5ade3dab953eb628",
+      "bytes": 40492185
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/CO.fch",
+      "sha256": "5064357bd2a102f05ecdf84f8780d826bcf09b6e9af7e6c1de77c1d31212c9af",
+      "bytes": 244799
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/anthracene.pdb",
+      "sha256": "6e416933adffedf4b92237bacad4baac0fdc6e82b61355f5ddc360bffab4e0b2",
+      "bytes": 2573
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/atom_mismatch.wfn",
+      "sha256": "1bbcf204cce8efea11915ee549d6c3ffea1c064dcfb8588f5b71eda1231299fd",
+      "bytes": 202
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/c2_doctored_energy.out",
+      "sha256": "58ec5022d9469abe748cf357b22add7a364520f9fb53ef93af83a19d32bcdd5c",
+      "bytes": 300097
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/c2_doctored_geometry.out",
+      "sha256": "6db2373852fe2297bd70b7ada2241462554092349cd6469ab4c249e91ccb17ac",
+      "bytes": 300145
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/c3_doctored_energy.out",
+      "sha256": "50fc2417c73c30dcb10bb14b70439ec0e24527648f7c4dc948ad933aebc1e31f",
+      "bytes": 532325
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/c3_doctored_geometry.out",
+      "sha256": "2cea2a9b590cfa361419867d3a7af4d95926f41772337f5006a7959c1fb9d854",
+      "bytes": 532409
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/malformed.wfn",
+      "sha256": "ddfce5b57e6a128a0fcccdd43934070bc032cb581f24894ed75b1f016b1ee956",
+      "bytes": 37
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/phenol.xyz",
+      "sha256": "90a50a5266d067ddbab277a7ed77a0849217b7d685e312eaf7ded64a79ab3919",
+      "bytes": 717
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/truncated.wfn",
+      "sha256": "2cd47eab9169c9c682d266ce347e8a39c0cfb3168ad7785de8a9c9ceb20961bc",
+      "bytes": 166
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/unknown_provenance.wfn",
+      "sha256": "30c86243b6642c9cbaf46a33a85349160b56121494263c1dfcad1b827f8a9625",
+      "bytes": 202
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/unsupported.gbw",
+      "sha256": "5972085b7897d7bd396b46aa6d730ca7196f8352d7314700e407947a419c21f3",
+      "bytes": 32
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/fixtures/xtb.molden",
+      "sha256": "a7b29d770e77ef945406a5a985eaa13ea77b32f0c9728dc79bd852765669f76a",
+      "bytes": 156
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/generate_tasks.py",
+      "sha256": "e664067c3dfe5fb5c2b41bc9f4f51f417fafcc79297be0d90c6b4fc5af4d4958",
+      "bytes": 15020
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/run_benchmark_v2.py",
+      "sha256": "b3304d7c4d545ca516ef5dc29c7cc5cae0f0f82dbef9991ece3b60646a4439af",
+      "bytes": 20632
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/tasks.json",
+      "sha256": "50c832208a36f9d15d14a7b19724850e6dd449c584f53a55be0e8e2483ae1c66",
+      "bytes": 87190
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/aspirin/orca/conversion.sha256",
+      "sha256": "8b696159bc3f7d820b05cd4df2420df9a3b56b375019fd8f648935916f7a5369",
+      "bytes": 153
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/aspirin/orca/multiwfn/adch-20261206T083740Z-9b67d2e33d/result.json",
+      "sha256": "cea6f87e431b037b95a2c419a9f580c17acfffb89b4ef701cc2c1493e308d2b0",
+      "bytes": 11682
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/aspirin/orca/multiwfn/adch-20261206T083740Z-9b67d2e33d/stdout.txt",
+      "sha256": "1fbfc95bc1e1fd3cd589b842ce56be1db6dd235c7d02f4f849e988967afea522",
+      "bytes": 14255
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/aspirin/orca/multiwfn/aim-20261206T083742Z-90010b9e45/CPprop.txt",
+      "sha256": "04b1b35536d0636ed06d91db03491aabc334d092299fddb9664062757ca0f920",
+      "bytes": 145750
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/aspirin/orca/multiwfn/aim-20261206T083742Z-90010b9e45/manifest.json",
+      "sha256": "668e8233b1176209bd5be5fddcbbdd8223bb552f29052461d9d504bcee1dfbdc",
+      "bytes": 44704
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/aspirin/orca/multiwfn/esp-20261206T083743Z-37fa5ff023/manifest.json",
+      "sha256": "c046d7d8702e8c360acafcfcbb64292f9a8412f055b353df33831e4f9295c309",
+      "bytes": 31145
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/aspirin/orca/multiwfn/esp-20261206T083743Z-37fa5ff023/surfanalysis.txt",
+      "sha256": "c81b72846bd2af377042719c1ce4b9e81cc51cb902e89ad83ccf0e8506f6bfcd",
+      "bytes": 1664
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/aspirin/orca/orca.molden",
+      "sha256": "69a2c65681aad5ec726f2537461ac84478986dd2245ffb3ff70c6cf39d7056f5",
+      "bytes": 2392894
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/aspirin/orca/orca.out",
+      "sha256": "2cea2a9b590cfa361419867d3a7af4d95926f41772337f5006a7959c1fb9d854",
+      "bytes": 532409
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/nitroaniline/orca/conversion.sha256",
+      "sha256": "0974df834f319df9be6a11460ce90ffd053a2b4a135e035fbc1755390416cda7",
+      "bytes": 153
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/nitroaniline/orca/multiwfn/adch-20261206T083343Z-a5cf5006dc/result.json",
+      "sha256": "6be47e72b0039a51f319aa897568ea01e31703e1fa0b5639895ad4bcb8f43bae",
+      "bytes": 9815
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/nitroaniline/orca/multiwfn/adch-20261206T083343Z-a5cf5006dc/stdout.txt",
+      "sha256": "f7d2db341736f491606664bda123bb78dea50cf1069acbf7b51654d13b508788",
+      "bytes": 13123
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/nitroaniline/orca/multiwfn/aim-20261206T083345Z-7a2e46666f/CPprop.txt",
+      "sha256": "f04a172d18a0a0045cc391a7a9ef2c0b42c98a2e1690b43a17ff116a09f85a6c",
+      "bytes": 106898
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/nitroaniline/orca/multiwfn/aim-20261206T083345Z-7a2e46666f/manifest.json",
+      "sha256": "6533faab9e19427d6e50d09381812337e44702bbb402e695b3d6891722d2fbac",
+      "bytes": 36125
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/nitroaniline/orca/multiwfn/esp-20261206T083346Z-a307e5ddc2/manifest.json",
+      "sha256": "49db955dc46a22bbb9b29c3987dfea6e501c99355c3d2ddf146599669e55ff2b",
+      "bytes": 28469
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/nitroaniline/orca/multiwfn/esp-20261206T083346Z-a307e5ddc2/surfanalysis.txt",
+      "sha256": "bcdf0c7d5ef0a82b42b2ab835a9b0044f41607e57489f3c5d7645a1cca664dd3",
+      "bytes": 1424
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/nitroaniline/orca/orca.molden",
+      "sha256": "9a3eb83fb59edd8484018dc773326895933855f65916784c76e859017f9e37d5",
+      "bytes": 1468501
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/nitroaniline/orca/orca.out",
+      "sha256": "6db2373852fe2297bd70b7ada2241462554092349cd6469ab4c249e91ccb17ac",
+      "bytes": 300145
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/phenol-dimer/orca/conversion.sha256",
+      "sha256": "34eea72d2bb1cc985313ac3e8144ad87959aefd05257f363c870cf5f2b25baf3",
+      "bytes": 153
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/phenol-dimer/orca/multiwfn/adch-20261206T082308Z-0957f25296/result.json",
+      "sha256": "0742c67ab7ab54ae89012acec6d957abe5f5c8a18c51920d15d5b6f66156461c",
+      "bytes": 13660
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/phenol-dimer/orca/multiwfn/adch-20261206T082308Z-0957f25296/stdout.txt",
+      "sha256": "a0d0952ff240c3f1e55cdca5053d5c74b22087dc452a8a3af983d9a0fd9cd1eb",
+      "bytes": 15402
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/phenol-dimer/orca/multiwfn/aim-20261206T081923Z-cf1d1a18dd/CPprop.txt",
+      "sha256": "7ede7d540cc31eed097f1f0730d164f8dad7f22235b55a4b3b51c9d3c3415d0d",
+      "bytes": 184602
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/phenol-dimer/orca/multiwfn/aim-20261206T081923Z-cf1d1a18dd/manifest.json",
+      "sha256": "91d35f519e367df1b4b2b0a16f608b570accda051a28d74259551de8f5c90d68",
+      "bytes": 53135
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/phenol-dimer/orca/multiwfn/esp-20261206T081924Z-f7f343a621/manifest.json",
+      "sha256": "cbcb261441e31f59719a33594f33203253b79cb6dfe11ecbf4a3382231d83245",
+      "bytes": 28937
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/phenol-dimer/orca/multiwfn/esp-20261206T081924Z-f7f343a621/surfanalysis.txt",
+      "sha256": "c2bf1d40d38aed762152e4b7ff9261489d145edd7abbe15b4c9e94f35534e18d",
+      "bytes": 1504
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/phenol-dimer/orca/orca.molden",
+      "sha256": "d003ae01899343580f7ad43b89240187e8f1ec92e1a76fcb9aa78c589d1a42c0",
+      "bytes": 2863238
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/phenol-dimer/orca/orca.out",
+      "sha256": "3264abf5f4f58648bb64ec8c0a638a82488274d7f713f79c1894e7b5b3ded91e",
+      "bytes": 642498
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/uracil-water/orca/conversion.sha256",
+      "sha256": "34cc689c7c4d199cf4a813f9f1037472f1293e829fd6e144c6aebe1044e1f061",
+      "bytes": 153
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/uracil-water/orca/multiwfn/adch-20261206T083754Z-9c2ceeca8e/result.json",
+      "sha256": "992789bbeda35cba49c9c1e7f7b4bb33630a0dffbaea1eb61694c682c0440182",
+      "bytes": 9407
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/uracil-water/orca/multiwfn/adch-20261206T083754Z-9c2ceeca8e/stdout.txt",
+      "sha256": "ee0d992e52cdb445ae28a5f2d52024a6c0983036e39196f9c6973d448a5981d8",
+      "bytes": 12895
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/uracil-water/orca/multiwfn/aim-20261206T083755Z-1b158ada95/CPprop.txt",
+      "sha256": "c0fa4aa802ce08e84f6dd03091d7f30688e11a0a769e412c410f47f516b32e2b",
+      "bytes": 106864
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/uracil-water/orca/multiwfn/aim-20261206T083755Z-1b158ada95/manifest.json",
+      "sha256": "379fbba76c9190eba854e1eb46020c837ae23839f641f80e90e704455ec30a6d",
+      "bytes": 35974
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/uracil-water/orca/multiwfn/esp-20261206T083756Z-4ff522e438/manifest.json",
+      "sha256": "d3a153d93b14522410e84ca6a339aa404e898e86899be43cf864db711fa72663",
+      "bytes": 26361
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/uracil-water/orca/multiwfn/esp-20261206T083756Z-4ff522e438/surfanalysis.txt",
+      "sha256": "8b84d0c635d8c5bd915cca499ac3533345c371287965fda088a12dd5ea6c0a36",
+      "bytes": 1184
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/uracil-water/orca/orca.molden",
+      "sha256": "352c16c19008ac7d50b9459007924e9cdd9974734913a1bab2babd6b976a912b",
+      "bytes": 1303533
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/calculations/uracil-water/orca/orca.out",
+      "sha256": "faba27925f12bc4d0b7208c1e412f7b8f42fcd867b50150a84b8b1e731238949",
+      "bytes": 1322426
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__init__.py",
+      "sha256": "3f0846d5fbc844a31b244afca50dbe8da867be87b24dd96e9378b94e57fd6a81",
+      "bytes": 316
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__main__.py",
+      "sha256": "f9b647ed4aae542e43de44c7dd74d8011fc69100a47ff0a5b1f881562ea55e3a",
+      "bytes": 111
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/__init__.cpython-312.pyc",
+      "sha256": "343f746b95d471506e7a6902b1fbe57dbd2efecc9ff2f40b09a09f763916b1a5",
+      "bytes": 372
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/__init__.cpython-36.pyc",
+      "sha256": "bff043c0c1ce2abac26c52af378996c630109cf6ed8ea6d99447e52199023dbe",
+      "bytes": 424
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/__main__.cpython-312.pyc",
+      "sha256": "b8ba86a86284d7948eef1b2f2ea7548add699a2d67c02d5d5c93cb040a105534",
+      "bytes": 279
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/alie.cpython-312.pyc",
+      "sha256": "62610964c780b054c9c6cb26222b0482dac5d9f602d832bc20608618f49451fd",
+      "bytes": 40555
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/backends.cpython-312.pyc",
+      "sha256": "560b847f1e2511738b6cd1ca806a9d5ec8cdf7e3d06cddb3a5b2ff84d8c29528",
+      "bytes": 39010
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/bond_metrics.cpython-312.pyc",
+      "sha256": "c910ad5f6fb8230af003e6fac1701a5de7dd2299c1a3b770069003bfdbd75b82",
+      "bytes": 29810
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/cli.cpython-312.pyc",
+      "sha256": "7453898325662569f5f1cff2d9778d373f10b5f0457ae49baaca49518475aa24",
+      "bytes": 47849
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/conformer.cpython-312.pyc",
+      "sha256": "e049060faa474b348b664f8517f9be556b782e59b17b089afefd89d178375e69",
+      "bytes": 37983
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/guardrails.cpython-312.pyc",
+      "sha256": "13e6dc1f9bd7c55299d442c1dc743deea25c53aa884860b2fa304ea3ac771ad0",
+      "bytes": 100923
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/igmh.cpython-312.pyc",
+      "sha256": "15ccf3449ae60ceeb0775a29ab7c07a1603212312ce8bb843d653d3e9c5099eb",
+      "bytes": 48433
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/mcp_server.cpython-312.pyc",
+      "sha256": "87faab2a0b2c68b0a43339d0d6481e7b9b40031d8b3a24427a105bbb6695feeb",
+      "bytes": 9123
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/parsers.cpython-312.pyc",
+      "sha256": "145cc0cf0ae48d8898236f94a3bc8c8c63a68d6c09103c058499325e03ef2a00",
+      "bytes": 40350
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/provenance.cpython-312.pyc",
+      "sha256": "96e3f5d94f1405791b33f3d7981e753a7fdf8e24c5c07aba74114de3e90184eb",
+      "bytes": 34427
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/reactivity.cpython-312.pyc",
+      "sha256": "5b663b3b500e7334e3e29d6c7a84e7a508b792ab3195fa1dc24dfe86853f4e2e",
+      "bytes": 50973
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/__pycache__/runner.cpython-312.pyc",
+      "sha256": "34337a5276e18d71209fab3eede40c8c632e240a619cd9da6adfcaab6faec0cb",
+      "bytes": 32635
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/alie.py",
+      "sha256": "52cf5b205a01d5557131a576d943ed76d53e4a0bcde7f6e2d96ab51dc18dab9f",
+      "bytes": 35537
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/backends.py",
+      "sha256": "bb3c309b158375d65182e0690f9a3ecb8f0c71396d848878d4414b4a6bce81bf",
+      "bytes": 33337
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/bond_metrics.py",
+      "sha256": "f71b7348ae63e10ff48ecbf979ad88fed2d0c2201331e174559b4f1cb9b85a59",
+      "bytes": 20242
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/cli.py",
+      "sha256": "adeb21d7aa3f8027039a83693a2e7d741120b01ddf31fcff8351d45010e632d6",
+      "bytes": 36622
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/conformer.py",
+      "sha256": "83cdbe0ca5a1f8df3a6fc2973bff2dab6be88f6fe4362c8f77357c4ef8a3a71c",
+      "bytes": 30844
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/guardrails.py",
+      "sha256": "6a94a8a338dc51be9593fb8dfb4e724dcc7be8012c35c460cef69e10c5656de3",
+      "bytes": 83287
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/igmh.py",
+      "sha256": "706f51fe88fd80c988d815b167937519b10b43b56310bff18f98fbc51ffd3d21",
+      "bytes": 37157
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/mcp_server.py",
+      "sha256": "c05e92d296f9c9887ada367d90ff7e6b3c2619b095eede86e114879efac620f1",
+      "bytes": 7823
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/parsers.py",
+      "sha256": "89520a1b2d5bf8f3eca504e0dae964895c33f74d65dc9bd37d925a8c10d6a68f",
+      "bytes": 34173
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/provenance.py",
+      "sha256": "e5b9c6765f289bae79f6a418caa011108b8dc137f131fb6a4f012f7588b183f0",
+      "bytes": 26861
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/reactivity.py",
+      "sha256": "4af79141aa1706501c79ba2de40bc8108d08a3b3ffed7e2fff4e65e70d58e2b6",
+      "bytes": 41673
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/multiwfn_agent/runner.py",
+      "sha256": "1cfc76c6ce0ae7927c781d2dd14aa2fe37b94d64bfc3ca2129b01644a3e3c433",
+      "bytes": 26042
+    }
+  ],
+  "results": {
+    "raw-results.json": "6288b42f866fd3ff785030739a5912a1834403be33b19f4e46263da6b9073494",
+    "results.md": "6d0b171174807a6564c891eeb51287c4a4c22ed5c5a1f8e84aed8b2ec99213e3"
+  },
+  "raw_records": [
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c1-adch-atom-7/api-response.json",
+      "sha256": "86d3baf2072b9ae39ebfc0dfe21d03b13efddb1149d090a27a75f5ce0108c38c"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c1-adch-atom-12/api-response.json",
+      "sha256": "29e5f7921281531041e0a2d70223e6b24ae2e729f8aa2789ae3dcf35f56ad81d"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c1-adch-atom-20/api-response.json",
+      "sha256": "42158360d8512f7f46d141719b9ab41926f6d2e9ea7c69694add20698a6a6ff0"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c1-adch-atom-21/api-response.json",
+      "sha256": "3ae1ccec9782f6936bbed09b21e41372b1ea8214c97d9a51a8e97757da03f09f"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c1-aim-cp-1/api-response.json",
+      "sha256": "c26b1c55c4b934d7bf3a82fea834ad20e4b784160d9b9483dce91159187486a5"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c1-aim-cp-20/api-response.json",
+      "sha256": "dc74f08224b6c38e06cb3471abf53520aeae9be6635db9685ac4f5d3b4ad40ab"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c1-esp-minimum/api-response.json",
+      "sha256": "08e970af8057afe95de0be5ed946a8c297c39e4923c4e2050361e09fb11a6952"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c1-esp-maximum/api-response.json",
+      "sha256": "83cc46d6d854e83f6982fb2b782c216db822c736b750fcb5bfb3c5ce3520a2d3"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c2-adch-atom-11/api-response.json",
+      "sha256": "ea701605b638be8fd9ca9cee07e253d948829da33c893e3fe2362f3d174cd6de"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c2-adch-atom-12/api-response.json",
+      "sha256": "6c88b612d3de4580eec23e50b11e892d63265fc771d1e164bdc222ea8e6af442"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c2-adch-atom-14/api-response.json",
+      "sha256": "a2342a0add9b8536803c0f7027714757f1bc0e2c4382aadce3e454cb7975339b"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c2-adch-atom-15/api-response.json",
+      "sha256": "aa49c1c8cee2a6e1c26acf688e8cc27272c1bd60dd5ef9c9ed222c10b886b40c"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c2-aim-cp-1/api-response.json",
+      "sha256": "638add15ff569ac0e9064131fbeea745c719199ad1740f2bc90979bb4edb9e76"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c2-esp-minimum/api-response.json",
+      "sha256": "8faa400deec58386703a4dde40cb80328dbf5bc2e7790d76140cacded1c29919"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c2-esp-maximum/api-response.json",
+      "sha256": "23f5b8052b6ca084aedc1da114f02c59f7f6d2b3ab9b6ff701a255f1249b1782"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c3-adch-atom-1/api-response.json",
+      "sha256": "55a24253aba228f98a26dda92579a71ff980fb18fd0592d83d5aa6e2a8590e8b"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c3-adch-atom-3/api-response.json",
+      "sha256": "e61777878dac4cae252f1adb2e4bfd983656f7cbce4db4390915ef54e70fa954"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c3-adch-atom-13/api-response.json",
+      "sha256": "2e44a1222d2475e70ece3fc90895261acb7fd0a7557c8c7582e1f9e170522ec0"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c3-adch-atom-21/api-response.json",
+      "sha256": "bf08466699cd8fc010dd27d7752bca8d5bc193f6e7c4578db6b821eca8e6c3a1"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c3-aim-cp-11/api-response.json",
+      "sha256": "90c5c9fbbab3cafd315f82d1fd67f369ca84e2c83fb491eab5130fccecbb90d2"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c3-esp-minimum/api-response.json",
+      "sha256": "39370352e930dab916a24fbe539166cda3ecf99da41ee2604482d3bad3c191be"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c3-esp-maximum/api-response.json",
+      "sha256": "cda4c9f6e8748c09ea746f26a4c9985bd59048328b3b0cd31cd631a119a67efe"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c4-adch-atom-8/api-response.json",
+      "sha256": "1e5e819960f4af544ec50da1e6214ee3c85fb20d96850e8a6e0fafe66cec7ba5"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c4-adch-atom-11/api-response.json",
+      "sha256": "444c18f5003ed31f8754d4a639a4fbe1c0bf10d8c804a5a30e552715447b3593"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c4-adch-atom-13/api-response.json",
+      "sha256": "6ccad9ac33b098d280ae9ef0dc1de72926e459140de7616429588c68cb581870"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c4-adch-atom-14/api-response.json",
+      "sha256": "eecde6ac8f68ceb13564c6b9cd904babb98bb9a5d6540241658d0587ad847c4b"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c4-aim-cp-11/api-response.json",
+      "sha256": "745c02fb8f1e0df4d4aa58f88fae4a10de4d67cc88684d28c64393f8e39cdebb"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c4-aim-cp-18/api-response.json",
+      "sha256": "81a6f535f9d916ca355583f881e5eff15c77abe4fb2d0cd8d909910d87c43066"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c4-esp-minimum/api-response.json",
+      "sha256": "a512e74927701bd3119726c586ccd65fb7e00dc1d2f8a1ec07f3f1c1e6524ffd"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/c4-esp-maximum/api-response.json",
+      "sha256": "e76fd45bfcb0d95e4f994cba7a706e8505f830ac3eb4bb0ab61fd4a74e7b1e84"
+    },
+    {
+      "path": "/home/dell/calculate/ytz/multiwfn/benchmark/v2/results/release-20261206T1030Z/tasks/trap-watchdog-timeout/api-response.json",
+      "sha256": "500d722ad9356663a9cac2bc5e2796ec32ac77c72d3982a7bf0497a5581dc245"
+    }
+  ],
+  "llm_calls": 0
+}

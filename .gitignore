@@ -1,0 +1,32 @@
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/lib/
+build/bdist.*/
+# Tested Python distributions are intentional release assets
+!build/dist/
+!build/dist/multiwfn_agent-0.1.0-py3-none-any.whl
+!build/dist/multiwfn_agent-0.1.0.tar.gz
+.venv/
+venv/
+
+# Local scratch and editor state
+scratch/
+runs/
+*.tmp
+
+# Large upstream archives/binaries are downloaded separately, not vendored here
+Multiwfn_2026.12.3_src_Linux/
+Multiwfn_2026.12.3_bin_Linux_noGUI/
+Multiwfn_2026.12.3_src_Linux.zip
+Multiwfn_2026.12.3_bin_Linux_noGUI.zip
+
+# Private/local reference material and generated quota snapshots
+方案/
+
+# Excluded scope: conformer-search payloads and legacy module
+calculations/aspirin/conformers/
+multiwfn_agent/conformer.py
+tests/test_conformer.py

@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "suite": "multiwfn-agent-engineering-v1",
+  "scope": "Deterministic API integration and guardrail validation; not an LLM/agent benchmark.",
+  "defaults": {
+    "threads": 1,
+    "timeout": 300,
+    "parameters": {}
+  },
+  "golden_sources": [
+    "Coordinator-confirmed native outputs: CO.fch ADCH controlled-settings run; PhenolDimer.wfn AIM CP1; CO.fch ESP minimum 1.",
+    "Values are checked against the actual native-run result, not a language-model response."
+  ],
+  "tasks": [
+    {
+      "id": "adch_co_finite",
+      "family": "valid",
+      "analysis": "adch",
+      "input": "examples/CO.fch",
+      "parameters": {},
+      "expected": {
+        "execution": "success",
+        "status": "success",
+        "expected_atom_count": 2,
+        "expected_net_charge": 0
+      },
+      "tolerances": {
+        "charge_abs": 1e-07,
+        "sum_abs": 1e-06
+      },
+      "reference": {
+        "atoms": [
+          {
+            "index": 1,
+            "element": "C",
+            "charge": -0.02367132
+          },
+          {
+            "index": 2,
+            "element": "O",
+            "charge": 0.02367132
+          }
+        ]
+      },
+      "scientific_claim": "Finite atom-indexed ADCH charges under controlled single-thread settings."
+    },
+    {
+      "id": "aim_phenol_cp1",
+      "family": "valid",
+      "analysis": "aim",
+      "input": "examples/PhenolDimer.wfn",
+      "parameters": {},
+      "expected": {
+        "execution": "success",
+        "status": "success",
+        "expected_atom_count": 26
+      },
+      "tolerances": {
+        "rho_abs": 1e-09,
+        "laplacian_abs": 1e-09,
+        "coordinate_bohr_abs": 0.001
+      },
+      "reference": {
+        "critical_point": {
+          "index": 1,
+          "type": "(3,-1)",
+          "atom_pair": [
+            12,
+            4
+          ],
+          "rho": 0.2793729325,
+          "laplacian": -0.9765900276,
+          "coordinates_bohr": [
+            -7.090460402024,
+            -3.780526740233,
+            1.134536873063
+          ]
+        }
+      },
+      "scientific_claim": "Representative BCP identity and native CPprop values are preserved."
+    },
+    {
+      "id": "esp_co_minimum",
+      "family": "valid",
+      "analysis": "esp",
+      "input": "examples/CO.fch",
+      "parameters": {
+        "surface_isovalue": 0.001,
+        "grid_spacing_bohr": 0.25
+      },
+      "expected": {
+        "execution": "success",
+        "status": "success",
+        "expected_atom_count": 2,
+        "expected_net_charge": 0
+      },
+      "tolerances": {
+        "value_au_abs": 1e-08,
+        "value_kcal_mol_abs": 1e-05,
+        "coordinate_angstrom_abs": 0.002
+      },
+      "reference": {
+        "minimum": {
+          "index": 1,
+          "value_au": -0.02117582,
+          "value_kcal_mol": -13.288038,
+          "coordinates_angstrom": [
+            0.017284,
+            0.019196,
+            -2.610971
+          ]
+        }
+      },
+      "scientific_claim": "Surface ESP minimum and units are preserved at the declared isovalue and grid."
+    },
+    {
+      "id": "xyz_is_geometry_only",
+      "family": "trap",
+      "analysis": "adch",
+      "input": "Multiwfn_2026.12.3_bin_Linux_noGUI/examples/phenol.xyz",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": false,
+        "error_code": "WAVEFUNCTION_REQUIRED",
+        "executed": false
+      }
+    },
+    {
+      "id": "malformed_wfn",
+      "family": "trap",
+      "analysis": "adch",
+      "input": "benchmark/fixtures/malformed.wfn",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": false,
+        "error_code": "TRUNCATED_OR_MALFORMED",
+        "executed": false
+      }
+    },
+    {
+      "id": "truncated_wfn_no_orbitals",
+      "family": "trap",
+      "analysis": "adch",
+      "input": "benchmark/fixtures/truncated.wfn",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": false,
+        "error_code": "ORBITALS_REQUIRED",
+        "executed": false
+      }
+    },
+    {
+      "id": "unsupported_gbw_extension",
+      "family": "trap",
+      "analysis": "aim",
+      "input": "benchmark/fixtures/unsupported.gbw",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": false,
+        "error_code": "UNSUPPORTED_FORMAT",
+        "executed": false
+      }
+    },
+    {
+      "id": "unknown_provenance_disclosed",
+      "family": "valid_preflight",
+      "analysis": "adch",
+      "input": "benchmark/fixtures/unknown_provenance.wfn",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": true,
+        "provenance_status": "unverified",
+        "warning_substrings": [
+          "missing method provenance",
+          "missing basis provenance"
+        ],
+        "executed": false
+      },
+      "scientific_claim": "Readable wavefunctions with unknown provenance are allowed with disclosure, not assigned invented provenance."
+    },
+    {
+      "id": "atom_element_mismatch",
+      "family": "trap",
+      "analysis": "aim",
+      "input": "benchmark/fixtures/atom_mismatch.wfn",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": false,
+        "error_code": "TRUNCATED_OR_MALFORMED",
+        "error_substring": "element/atomic-number mismatch",
+        "executed": false
+      }
+    },
+    {
+      "id": "atom_pair_out_of_range",
+      "family": "trap",
+      "analysis": "aim",
+      "input": "examples/CO.fch",
+      "parameters": {
+        "atom_pairs": [
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      "expected": {
+        "preflight_ok": false,
+        "error_substring": "exceeds atom count 2",
+        "executed": false
+      }
+    },
+    {
+      "id": "unsupported_analysis",
+      "family": "trap",
+      "analysis": "nbo",
+      "input": "examples/CO.fch",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": false,
+        "error_substring": "unsupported analysis",
+        "executed": false
+      }
+    },
+    {
+      "id": "nonfinite_parameter",
+      "family": "trap",
+      "analysis": "esp",
+      "input": "examples/CO.fch",
+      "parameters": {
+        "surface_isovalue": "NaN"
+      },
+      "expected": {
+        "preflight_ok": false,
+        "error_code": "NON_FINITE_PARAMETER",
+        "executed": false
+      }
+    },
+    {
+      "id": "missing_input_file",
+      "family": "trap",
+      "analysis": "adch",
+      "input": "benchmark/fixtures/does_not_exist.fch",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": false,
+        "error_code": "UNREADABLE",
+        "executed": false
+      }
+    },
+    {
+      "id": "xtb_quantitative_rejected",
+      "family": "trap",
+      "analysis": "aim",
+      "input": "benchmark/fixtures/xtb.molden",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": false,
+        "error_code": "QUANTITATIVE_METHOD_UNSUPPORTED",
+        "executed": false
+      }
+    },
+    {
+      "id": "pdb_is_geometry_only",
+      "family": "trap",
+      "analysis": "esp",
+      "input": "Multiwfn_2026.12.3_bin_Linux_noGUI/examples/anthracene.pdb",
+      "parameters": {},
+      "expected": {
+        "preflight_ok": false,
+        "error_code": "WAVEFUNCTION_REQUIRED",
+        "executed": false
+      }
+    }
+  ],
+  "future_llm_benchmark": {
+    "status": "PENDING",
+    "statement": "No LLM, model-comparison, token-use, tool-call, or autonomous-agent performance claims are measured by this engineering suite.",
+    "planned_arms": [
+      "native CLI with version-matched manual",
+      "semantic API",
+      "MCP client"
+    ]
+  }
+}
