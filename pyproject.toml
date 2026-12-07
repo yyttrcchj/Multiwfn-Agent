@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "multiwfn-agent"
 version = "0.1.1"
-description = "Guardrailed, reproducible Multiwfn analysis interface"
+description = "WaveLedger provides a guardrailed, reproducible interface for Multiwfn analysis"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -17,6 +17,9 @@ dependencies = []
 cli = ["typer>=0.12"]
 mcp = ["fastmcp>=2.0"]
 dev = ["pytest>=8", "typer>=0.12", "fastmcp>=2.0"]
+
+[project.urls]
+Repository = "https://github.com/yyttrcchj/WaveLedger"
 
 [project.scripts]
 multiwfn-agent = "multiwfn_agent.cli:app_main"

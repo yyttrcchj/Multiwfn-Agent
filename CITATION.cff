@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the required Multiwfn papers."
-title: "Multiwfn-Agent: A Replayable, Guardrailed Tool Layer for Auditable Wavefunction Analysis"
+title: "WaveLedger: A Replayable, Guardrailed Tool Layer for Auditable Wavefunction Analysis"
 version: 0.1.1
 date-released: 2026-12-06
 type: software
 authors:
   - name: "Multiwfn-Agent contributors"
-repository-code: "https://github.com/yyttrcchj/Multiwfn-Agent"
+repository-code: "https://github.com/yyttrcchj/WaveLedger"
 license: MIT
 abstract: >-
   Guardrailed CLI and optional MCP tool layer for deterministic,

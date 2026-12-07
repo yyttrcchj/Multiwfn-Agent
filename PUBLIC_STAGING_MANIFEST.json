@@ -3,7 +3,7 @@
   "status": "SOFTWARE-ONLY RELEASE — PRIVATE DEVELOPMENT REPOSITORY",
   "scope": "Code, tests, small licensed examples, benchmark definitions/summary and build/install metadata only.",
   "file_count": 98,
-  "total_bytes": 5773046,
+  "total_bytes": 5773284,
   "files": [
     {
       "path": ".gitignore",
@@ -12,8 +12,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 527,
-      "sha256": "13137bc4a8f8ca4628829aa7ab839022c42318094febafd280decc924ee5fdf5"
+      "bytes": 519,
+      "sha256": "6fd9d716ef687327527c47c2b330f2a53d0fab4eac7c91424353c867f5ac80a9"
     },
     {
       "path": "LICENSE",
@@ -42,8 +42,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5212,
-      "sha256": "66ec966d406b20dbbeeccfdeae179c227c8733ee47b02b55c7d78aaace95e019"
+      "bytes": 5361,
+      "sha256": "41a1e0e8a7865a21eec51be013001ea980e8cb115630f34d1d0f429aba75e0ca"
     },
     {
       "path": "benchmark/README.md",
@@ -362,8 +362,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 706,
-      "sha256": "352c31b750e38365eaebf7c6cabf95c847e09447df7f7896bab2370633fb82a0"
+      "bytes": 803,
+      "sha256": "fa74e961e5229824ad18d83e3cf12dbcea7beef885e4b2febf75367277e545eb"
     },
     {
       "path": "scripts/build_multiwfn.sh",

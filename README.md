@@ -1,4 +1,4 @@
-# Multiwfn-Agent
+# WaveLedger
 
 A narrow, auditable Python interface for **Multiwfn 2026.12.3** wavefunction post-processing.
 
@@ -19,7 +19,7 @@ The tool validates inputs, observes native prompts through a PTY state machine, 
 
 This is a **software release repository**. It intentionally excludes manuscript drafts, Supporting Information, unpublished case-study evidence, raw wavefunctions, large grids, private run logs and internal audit archives. Those materials are preserved separately by the authors.
 
-The repository is private during development and must be made public before journal submission if reviewers need access.
+The source code and releases are hosted in the [WaveLedger repository](https://github.com/yyttrcchj/WaveLedger).
 
 ## Requirements
 
@@ -42,7 +42,7 @@ python -m pip install .
 python -m pip install '.[cli,mcp]'
 ```
 
-Or install the tested wheel from the GitHub release:
+Or install the tested wheel from [GitHub Releases](https://github.com/yyttrcchj/WaveLedger/releases):
 
 ```bash
 python -m pip install multiwfn_agent-0.1.1-py3-none-any.whl
@@ -104,4 +104,4 @@ When using Multiwfn, cite the required main papers:
 - Lu, T.; Chen, F. *J. Comput. Chem.* **2012**, *33*, 580–592. DOI: [10.1002/jcc.22885](https://doi.org/10.1002/jcc.22885).
 - Lu, T. *J. Chem. Phys.* **2024**, *161*, 082503. DOI: [10.1063/5.0216272](https://doi.org/10.1063/5.0216272).
 
-`multiwfn-agent cite` prints attribution information. The software's archival DOI is pending; no DOI is claimed until an actual public archive exists.
+`multiwfn-agent cite` prints attribution information. WaveLedger v0.1.3 is archived on Zenodo at [10.5281/zenodo.24889773](https://doi.org/10.5281/zenodo.24889773). The [concept DOI](https://doi.org/10.5281/zenodo.24889772) identifies WaveLedger across versions.
