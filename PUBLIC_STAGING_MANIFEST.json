@@ -2,48 +2,28 @@
   "schema_version": "2.0",
   "status": "SOFTWARE-ONLY RELEASE — PRIVATE DEVELOPMENT REPOSITORY",
   "scope": "Code, tests, small licensed examples, benchmark definitions/summary and build/install metadata only.",
-  "file_count": 98,
-  "total_bytes": 5773276,
+  "file_count": 101,
+  "total_bytes": 6037742,
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 862,
-      "sha256": "4e70ba93c4b6a5ae4c7df8fa310d918ba440dd575c52404e66adeadb968295eb"
+      "bytes": 942,
+      "sha256": "f37b7099cc63aa1d64811e37ef00b47d124bec3b4af97482d37d4a2a388921b4"
     },
     {
       "path": "CITATION.cff",
       "bytes": 515,
-      "sha256": "7ee055a3ace78566ca3ba45c8db1b31f51ffdef227f2d56647f277d5f48fe60c"
+      "sha256": "c6a81dc73d5478a2151dbdccb8419a40d94ae3e2b9216f906f1d26c4ee1284b5"
     },
     {
       "path": "LICENSE",
-      "bytes": 1374,
-      "sha256": "8e25651a9014c145fbe05dc9607877e2d5687cd8e399b409e8cbc2d390b461b2"
-    },
-    {
-      "path": "examples/vendor/CDA/COBH3_ORCA/CO.molden",
-      "bytes": 24213,
-      "sha256": "922774f8eb6aacfe6b62019fdb5dfabf5cd2723dcc525199db8725c3f8510c0e"
-    },
-    {
-      "path": "examples/vendor/CO.fch",
-      "bytes": 244799,
-      "sha256": "5064357bd2a102f05ecdf84f8780d826bcf09b6e9af7e6c1de77c1d31212c9af"
-    },
-    {
-      "path": "examples/vendor/PhenolDimer.wfn",
-      "bytes": 373025,
-      "sha256": "7a765e0095436f4cbf2ed8798cf526d4aabeaf258e3758e19c26812b14077e55"
-    },
-    {
-      "path": "examples/vendor/Pt_lanl2.wfx",
-      "bytes": 23567,
-      "sha256": "feb411ecefebb1477a2e86ceadcb1cac2f0d40c184456db0533e7c5da59f3983"
+      "bytes": 1366,
+      "sha256": "33b772777dd3c6217defe0f1338d9cdae0d7f0a75735720f635853cb10443524"
     },
     {
       "path": "README.md",
-      "bytes": 5361,
-      "sha256": "41a1e0e8a7865a21eec51be013001ea980e8cb115630f34d1d0f429aba75e0ca"
+      "bytes": 5792,
+      "sha256": "e96f86e1939d0898118c74d9390cfb15085fae04abf826a97b70f206e9335387"
     },
     {
       "path": "benchmark/README.md",
@@ -221,6 +201,16 @@
       "sha256": "b448fd56704f3fa5e9735dc11bc99f7615ac4a811e444ec5d50c511f920bc316"
     },
     {
+      "path": "build/dist/waveldger-0.1.4-py3-none-any.whl",
+      "bytes": 112122,
+      "sha256": "74207ef94c0323dcaf9f99f87776f86003145c452d5e231af4ae921f59afebe8"
+    },
+    {
+      "path": "build/dist/waveldger-0.1.4.tar.gz",
+      "bytes": 141906,
+      "sha256": "743535b5b80fc161899105f4e96e75b0637fdc9590c4c903c03b19c5d50bfea6"
+    },
+    {
       "path": "build/numerical_smoke.py",
       "bytes": 2635,
       "sha256": "fd083a6103d3e0a7e59e6b9fd5b89e319888320bc5d34eabe08aac9c15c4c2b1"
@@ -252,8 +242,8 @@
     },
     {
       "path": "docs/design.md",
-      "bytes": 27840,
-      "sha256": "1525b8ea56a3cd93367c497f420187a52a36ba0f63558e69f13ca9679e47ade1"
+      "bytes": 27830,
+      "sha256": "dbc08715d099e36c964fb9b7565ada1530203817dbc1cb71cbe1ebd425ddc84b"
     },
     {
       "path": "docs/release-notes-v0.1.0.md",
@@ -264,6 +254,11 @@
       "path": "docs/release-notes-v0.1.1.md",
       "bytes": 1465,
       "sha256": "e47e8d711c36029b135a176595169914ee5e2610d30d215a0ef6dc518ae546b7"
+    },
+    {
+      "path": "docs/release-notes-v0.1.4.md",
+      "bytes": 2206,
+      "sha256": "cce6a786552c485e3085465d59329475fa7429e9a49309149b98b29c8c6aca36"
     },
     {
       "path": "docs/release-scope.md",
@@ -292,8 +287,28 @@
     },
     {
       "path": "examples/README.md",
-      "bytes": 2942,
-      "sha256": "0d4b158ebcb9c9b200db8dbf239f9cad98f571a4307318a5d46d83cf070f0258"
+      "bytes": 2922,
+      "sha256": "085dbc83a5873a50a5d1c4c8eb05600f4de3374d26027afd74dc39212d041b2b"
+    },
+    {
+      "path": "examples/vendor/CDA/COBH3_ORCA/CO.molden",
+      "bytes": 24213,
+      "sha256": "922774f8eb6aacfe6b62019fdb5dfabf5cd2723dcc525199db8725c3f8510c0e"
+    },
+    {
+      "path": "examples/vendor/CO.fch",
+      "bytes": 244799,
+      "sha256": "5064357bd2a102f05ecdf84f8780d826bcf09b6e9af7e6c1de77c1d31212c9af"
+    },
+    {
+      "path": "examples/vendor/PhenolDimer.wfn",
+      "bytes": 373025,
+      "sha256": "7a765e0095436f4cbf2ed8798cf526d4aabeaf258e3758e19c26812b14077e55"
+    },
+    {
+      "path": "examples/vendor/Pt_lanl2.wfx",
+      "bytes": 23567,
+      "sha256": "feb411ecefebb1477a2e86ceadcb1cac2f0d40c184456db0533e7c5da59f3983"
     },
     {
       "path": "multiwfn_agent/__init__.py",
@@ -322,8 +337,8 @@
     },
     {
       "path": "multiwfn_agent/cli.py",
-      "bytes": 36622,
-      "sha256": "adeb21d7aa3f8027039a83693a2e7d741120b01ddf31fcff8351d45010e632d6"
+      "bytes": 36612,
+      "sha256": "53ad89a16b2eed6899f82444d1f207d76bff3b496df8d4d280ae6f3f13d73540"
     },
     {
       "path": "multiwfn_agent/guardrails.py",
@@ -337,8 +352,8 @@
     },
     {
       "path": "multiwfn_agent/mcp_server.py",
-      "bytes": 7823,
-      "sha256": "c05e92d296f9c9887ada367d90ff7e6b3c2619b095eede86e114879efac620f1"
+      "bytes": 7813,
+      "sha256": "34d267cf1c3d35a3b4e4cd3475d4ae1b6db72d4eee8b2d2af4efa633c3d46df8"
     },
     {
       "path": "multiwfn_agent/parsers.py",
@@ -352,8 +367,8 @@
     },
     {
       "path": "multiwfn_agent/reactivity.py",
-      "bytes": 41673,
-      "sha256": "4af79141aa1706501c79ba2de40bc8108d08a3b3ffed7e2fff4e65e70d58e2b6"
+      "bytes": 41668,
+      "sha256": "4468f9edd3be788c05c4f6262458b8fc94917a2c1d20b9a7c0a8b006bcc8b057"
     },
     {
       "path": "multiwfn_agent/runner.py",
@@ -362,8 +377,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 799,
-      "sha256": "ef06b912ed05c57837b0fd8366738d7de2ffd50cfe13db3208dfc2d1b5f1e2a6"
+      "bytes": 919,
+      "sha256": "39f78c9b8b2370be4a783425bef666d6e17ec16c1acfaab00cdbcdc3b373ac49"
     },
     {
       "path": "scripts/build_multiwfn.sh",
@@ -377,13 +392,13 @@
     },
     {
       "path": "scripts/run_demo.py",
-      "bytes": 11515,
-      "sha256": "2282ee1e9a4b7050d1c9a662d8577f42e6209fbe80fad9e95ce130aaf1489341"
+      "bytes": 11562,
+      "sha256": "b6c4f85f6c3b93baadbee48f4a500e02969412cd75bd15ec6c2739c7bc08602c"
     },
     {
       "path": "scripts/stage_public_release.py",
-      "bytes": 5912,
-      "sha256": "02256526eeb154aa188aba0619cacd09046127d02932c6797e7ebde70ae3fc98"
+      "bytes": 6040,
+      "sha256": "722e7755cdfd864c37c2fe5687c8b3ba4951e5320d764af654fe89c6e3d6fb02"
     },
     {
       "path": "tests/test_alie.py",
@@ -402,8 +417,8 @@
     },
     {
       "path": "tests/test_cli.py",
-      "bytes": 16841,
-      "sha256": "f1fc732470421036ea2decfd8e75a299c5d22626b799e3fad62449e6178e707c"
+      "bytes": 17901,
+      "sha256": "744b46fa9790a098a040c567bced9d7843b1a97e20cdbdf37cb2d9c53e5bb939"
     },
     {
       "path": "tests/test_guardrails.py",
@@ -417,8 +432,8 @@
     },
     {
       "path": "tests/test_mcp.py",
-      "bytes": 4685,
-      "sha256": "9bd3b179d5aaed886b5ccdbd4be85e17b122d4340088eaa3cace51ff0467dae9"
+      "bytes": 4731,
+      "sha256": "d72a3db36fe16cdf8499c8c0d99cdc768e7b0d01a0ae2564df3a49c3301d7536"
     },
     {
       "path": "tests/test_parsers.py",
@@ -442,8 +457,8 @@
     },
     {
       "path": "uv.lock",
-      "bytes": 436866,
-      "sha256": "fc414aecf915116e9195313a83794e0e90750e200122eb5e160a0208f9ad2566"
+      "bytes": 443249,
+      "sha256": "732dbc93ffa917c801ff5d5182b45dc2f7d95a0b037b83fde7bdba26f9040d80"
     },
     {
       "path": "verification/fixtures/upstream_logs/README.md",

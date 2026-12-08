@@ -186,11 +186,16 @@ def test_verify_exit_code(capsys, monkeypatch):
 
 
 def test_console_entrypoint_matches_module_help():
+    import shutil
     import subprocess
+    import sys
     root = Path(__file__).resolve().parents[1]
-    console = subprocess.run([str(root / ".venv/bin/multiwfn-agent"), "--help"], cwd=root,
+    console_path = shutil.which("waveldger")
+    if console_path is None:
+        pytest.skip("the waveldger console script is not installed")
+    console = subprocess.run([console_path, "--help"], cwd=root,
                              capture_output=True, text=True)
-    module = subprocess.run([str(root / ".venv/bin/python"), "-m", "multiwfn_agent", "--help"], cwd=root,
+    module = subprocess.run([sys.executable, "-m", "multiwfn_agent", "--help"], cwd=root,
                             capture_output=True, text=True)
     assert console.returncode == module.returncode == 0
     commands = ("inspect", "run", "replay", "verify", "cite", "doctor")
@@ -198,9 +203,31 @@ def test_console_entrypoint_matches_module_help():
     assert all(command in module.stdout for command in commands)
 
 
+def test_deprecated_alias_entrypoint_matches_module_help():
+    """The pre-0.1.4 ``multiwfn-agent`` console script must keep working until v0.2.0."""
+    import shutil
+    import subprocess
+    root = Path(__file__).resolve().parents[1]
+    alias_path = shutil.which("multiwfn-agent")
+    if alias_path is None:
+        pytest.skip("the deprecated multiwfn-agent console script is not installed")
+    alias = subprocess.run([alias_path, "--help"], cwd=root,
+                           capture_output=True, text=True)
+    assert alias.returncode == 0
+    commands = ("inspect", "run", "replay", "verify", "cite", "doctor")
+    assert all(command in alias.stdout for command in commands)
+
+
+def test_program_name_is_waveldger():
+    """Help output advertises the renamed command, not the deprecated alias."""
+    assert cli._parser().prog == "waveldger"
+    if cli._app is not None:
+        assert cli._app.info.name == "waveldger"
+
+
 def test_console_entrypoint_falls_back_without_typer(monkeypatch, capsys):
     monkeypatch.setattr(cli, "_app", None)
-    monkeypatch.setattr("sys.argv", ["multiwfn-agent", "--help"])
+    monkeypatch.setattr("sys.argv", ["waveldger", "--help"])
     with pytest.raises(SystemExit) as exc:
         cli.app_main()
     assert exc.value.code == 0

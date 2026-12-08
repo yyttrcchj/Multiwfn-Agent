@@ -517,7 +517,7 @@ def _bdd(args: argparse.Namespace) -> tuple[dict[str, Any], int]:
 
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="multiwfn-agent",
+        prog="waveldger",
         description="Validated, reproducible Multiwfn analyses (ADCH, AIM, ESP).",
     )
     sub = parser.add_subparsers(dest="command", required=True)
@@ -624,7 +624,7 @@ except ImportError:  # pragma: no cover - depends on environment
 
 if typer is not None:
     _app = typer.Typer(
-        name="multiwfn-agent", help="Validated, reproducible Multiwfn analyses.",
+        name="waveldger", help="Validated, reproducible Multiwfn analyses.",
         add_completion=False, no_args_is_help=True, pretty_exceptions_enable=False,
         context_settings={"help_option_names": ["-h", "--help"]},
     )

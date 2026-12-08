@@ -27,11 +27,11 @@ From the repository root, with the package installed and `MULTIWFN_BINARY`
 set (or a compatible `build/Multiwfn_noGUI` present):
 
 ```bash
-multiwfn-agent run examples/CO.fch --analysis adch --params '{}' \
+waveldger run examples/CO.fch --analysis adch --params '{}' \
   --output-dir runs/example-adch --json
-multiwfn-agent run examples/PhenolDimer.wfn --analysis aim --params '{}' \
+waveldger run examples/PhenolDimer.wfn --analysis aim --params '{}' \
   --output-dir runs/example-aim --json
-multiwfn-agent run examples/CO.fch --analysis esp \
+waveldger run examples/CO.fch --analysis esp \
   --params '{"surface_isovalue":0.001}' --output-dir runs/example-esp --json
 python scripts/run_demo.py --output-dir demo_runs
 ```
@@ -58,4 +58,4 @@ topology search actually finds a corresponding `(3,-1)` critical point.
 Cite both Multiwfn main papers (2012 JCC, DOI `10.1002/jcc.22885`; 2024 JCP,
 DOI `10.1063/5.0216272`) in the main text when using the software, plus the
 original papers for ADCH, surface analysis and ESP evaluation as applicable.
-Full references are in the repository README and `multiwfn-agent cite`.
+Full references are in the repository README and `waveldger cite`.

@@ -15,6 +15,7 @@ from multiwfn_agent import mcp_server
 
 
 def test_exact_tool_names():
+    assert mcp_server.mcp.name == "waveldger"
     # Use the public async registry API, not version-specific internals.
     tools = asyncio.run(mcp_server.mcp.list_tools())
     assert {tool.name for tool in tools} == {

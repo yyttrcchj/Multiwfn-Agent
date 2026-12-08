@@ -3,8 +3,8 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "multiwfn-agent"
-version = "0.1.1"
+name = "waveldger"
+version = "0.1.4"
 description = "WaveLedger provides a guardrailed, reproducible interface for Multiwfn analysis"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -22,6 +22,8 @@ dev = ["pytest>=8", "typer>=0.12", "fastmcp>=2.0"]
 Repository = "https://github.com/yyttrcchj/WaveLedger"
 
 [project.scripts]
+waveldger = "multiwfn_agent.cli:app_main"
+# Deprecated compatibility alias for the pre-0.1.4 command name; removed in 0.2.0.
 multiwfn-agent = "multiwfn_agent.cli:app_main"
 
 [tool.setuptools.packages.find]

@@ -11,7 +11,7 @@
 
 ## 1. Purpose and non-goals
 
-`multiwfn-agent` v0.1 is a deterministic, auditable adapter around a fixed
+`waveldger` v0.1 is a deterministic, auditable adapter around a fixed
 Multiwfn noGUI build. It turns a typed analysis request into an isolated native
 run, parses evidence into compact structured results, and records enough
 provenance for another person or agent to verify and replay it.
@@ -159,7 +159,7 @@ provenance laundering. The implemented mechanism is an explicit, falsifiable
 binding:
 
 ```text
-multiwfn-agent run wave.molden --analysis adch --upstream-log orca.out
+waveldger run wave.molden --analysis adch --upstream-log orca.out
 ```
 
 Rules:

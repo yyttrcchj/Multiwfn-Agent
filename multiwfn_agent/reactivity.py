@@ -733,7 +733,7 @@ def write_provenance_manifest(
     The custom ``bdd_manifest.json`` is always written for human/audit use, but it
     is NOT in the shared provenance schema.  This emits a second,
     standards-compliant ``bdd_provenance_manifest.json`` that the shared
-    ``multiwfn-agent verify`` understands (``bdd`` is a registered extension
+    ``waveldger verify`` understands (``bdd`` is a registered extension
     analysis).  Returns the path, or ``None`` if the shared modules are
     unavailable (the run is never failed over provenance bookkeeping).
     """
