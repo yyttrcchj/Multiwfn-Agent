@@ -97,7 +97,7 @@ def _module_analysis(module: str, func: str, **kwargs: Any) -> dict[str, Any]:
 
 if FastMCP is not None:
     mcp = FastMCP(
-        "waveldger",
+        "waveledger",
         instructions=(
             "Validated Multiwfn ADCH/AIM/ESP analyses. Use inspect_wavefunction first; "
             "geometry-only files cannot be used for wavefunction analyses. Results are "
@@ -176,7 +176,7 @@ else:  # pragma: no cover - depends on environment
 
 def main() -> None:
     if mcp is None:
-        raise SystemExit("FastMCP is not installed; install waveldger[mcp]")
+        raise SystemExit("FastMCP is not installed; install waveledger[mcp]")
     mcp.run()
 
 

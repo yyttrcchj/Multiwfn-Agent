@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the installed waveldger CLI on the bundled small examples.
+"""Run the installed waveledger CLI on the bundled small examples.
 
 This is an integration smoke test, not a physics validation or an LLM
 benchmark.  A failed/skipped analysis is recorded, never converted to a pass.
@@ -116,7 +116,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--binary", type=Path, help="optional Multiwfn noGUI executable")
     parser.add_argument(
         "--cli",
-        default=os.environ.get("WAVELEDGER_CLI", os.environ.get("MULTIWFN_AGENT_CLI", "waveldger")),
+        default=os.environ.get("WAVELEDGER_CLI", os.environ.get("MULTIWFN_AGENT_CLI", "waveledger")),
     )
     parser.add_argument("--python", default=sys.executable,
                         help="Python used for 'python -m multiwfn_agent' CLI mode")

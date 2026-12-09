@@ -3,12 +3,13 @@
 A narrow, auditable Python interface for **Multiwfn 2026.12.3** wavefunction post-processing.
 
 > [!NOTE]
-> WaveLedger was published as **Multiwfn-Agent** through v0.1.3. The project name, the
-> distribution name and the `waveldger` command changed in v0.1.4. The Python import
-> package `multiwfn_agent` is unchanged, and the `multiwfn-agent` command is kept as a
-> deprecated alias until v0.2.0.
+> WaveLedger was published as **Multiwfn-Agent** through v0.1.3. The v0.1.5 release
+> sets the distribution name and primary `waveledger` command (correcting the
+> `waveldger` typo in v0.1.4). The Python import package `multiwfn_agent` is
+> unchanged, and both `waveldger` and `multiwfn-agent` are kept as deprecated
+> compatibility aliases until v0.2.0.
 
-Version 0.1.4 exposes three analyses through a shared execution core, a command-line interface, and an optional MCP server:
+Version 0.1.5 exposes three analyses through a shared execution core, a command-line interface, and an optional MCP server:
 
 | Analysis | Delivered result |
 |---|---|
@@ -51,7 +52,7 @@ python -m pip install '.[cli,mcp]'
 Or install the tested wheel from [GitHub Releases](https://github.com/yyttrcchj/WaveLedger/releases):
 
 ```bash
-python -m pip install waveldger-0.1.4-py3-none-any.whl
+python -m pip install waveledger-0.1.5-py3-none-any.whl
 ```
 
 ## Configure and run
@@ -60,16 +61,16 @@ Set the native executable explicitly; do not rely on another machine's paths:
 
 ```bash
 export MULTIWFN_BINARY=/path/to/Multiwfn_noGUI
-waveldger doctor
-waveldger run examples/CO.fch --analysis adch --params '{}' \
+waveledger doctor
+waveledger run examples/CO.fch --analysis adch --params '{}' \
   --output-dir runs/example-adch --json
-waveldger run examples/PhenolDimer.wfn --analysis aim --params '{}' \
+waveledger run examples/PhenolDimer.wfn --analysis aim --params '{}' \
   --output-dir runs/example-aim --json
-waveldger run examples/CO.fch --analysis esp \
+waveledger run examples/CO.fch --analysis esp \
   --params '{"surface_isovalue":0.001}' --output-dir runs/example-esp --json
 ```
 
-Use `waveldger --help` for commands and `python -m multiwfn_agent --help` for the module entrypoint. The former `multiwfn-agent` command still resolves to the same entry point and will be removed in v0.2.0.
+Use `waveledger --help` for commands and `python -m multiwfn_agent --help` for the module entrypoint. The former `waveldger` and `multiwfn-agent` commands still resolve to the same entry point and will be removed in v0.2.0.
 
 The optional backend planner contains site-specific defaults. Public users must configure their own ORCA, Gaussian, xTB, OpenMPI, Multiwfn and scheduler paths. Backend discovery and `doctor` perform static inspection only; they do not submit jobs.
 
@@ -98,8 +99,9 @@ The wrapper is independent of the native build. To reproduce the tested local na
 - [Build instructions](docs/build.md)
 - [Benchmark protocol](docs/benchmark-protocol.md)
 - [Validation summary](docs/validation.md)
-- [Release notes](docs/release-notes-v0.1.4.md)
-- [Previous release notes](docs/release-notes-v0.1.1.md)
+- [Release notes](docs/release-notes-v0.1.5.md)
+- [Previous release notes (v0.1.4)](docs/release-notes-v0.1.4.md)
+- [Previous release notes (v0.1.1)](docs/release-notes-v0.1.1.md)
 - [Release scope](docs/release-scope.md)
 
 ## Licensing and citation
@@ -111,4 +113,4 @@ When using Multiwfn, cite the required main papers:
 - Lu, T.; Chen, F. *J. Comput. Chem.* **2012**, *33*, 580–592. DOI: [10.1002/jcc.22885](https://doi.org/10.1002/jcc.22885).
 - Lu, T. *J. Chem. Phys.* **2024**, *161*, 082503. DOI: [10.1063/5.0216272](https://doi.org/10.1063/5.0216272).
 
-`waveldger cite` prints attribution information. WaveLedger v0.1.3 is archived on Zenodo at [10.5281/zenodo.24889773](https://doi.org/10.5281/zenodo.24889773). The [concept DOI](https://doi.org/10.5281/zenodo.24889772) identifies WaveLedger across versions.
+`waveledger cite` prints attribution information. WaveLedger v0.1.3 is archived on Zenodo at [10.5281/zenodo.24889773](https://doi.org/10.5281/zenodo.24889773). The [concept DOI](https://doi.org/10.5281/zenodo.24889772) identifies WaveLedger across versions.

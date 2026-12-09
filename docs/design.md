@@ -11,7 +11,7 @@
 
 ## 1. Purpose and non-goals
 
-`waveldger` v0.1 is a deterministic, auditable adapter around a fixed
+`waveledger` v0.1 is a deterministic, auditable adapter around a fixed
 Multiwfn noGUI build. It turns a typed analysis request into an isolated native
 run, parses evidence into compact structured results, and records enough
 provenance for another person or agent to verify and replay it.
@@ -159,7 +159,7 @@ provenance laundering. The implemented mechanism is an explicit, falsifiable
 binding:
 
 ```text
-waveldger run wave.molden --analysis adch --upstream-log orca.out
+waveledger run wave.molden --analysis adch --upstream-log orca.out
 ```
 
 Rules:

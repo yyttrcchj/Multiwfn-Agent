@@ -33,7 +33,7 @@ SCRIPT_FILES = {
 DOC_FILES = {
     "docs/design.md", "docs/benchmark-protocol.md", "docs/build.md",
     "docs/validation.md", "docs/release-notes-v0.1.0.md", "docs/release-notes-v0.1.1.md",
-    "docs/release-notes-v0.1.4.md", "docs/release-scope.md",
+    "docs/release-notes-v0.1.4.md", "docs/release-notes-v0.1.5.md", "docs/release-scope.md",
 }
 EXAMPLE_FILES = {
     "examples/README.md", "examples/Multiwfn_LICENSE.txt",
@@ -47,6 +47,8 @@ BUILD_FILES = {
     "build/dist/multiwfn_agent-0.1.1.tar.gz",
     "build/dist/waveldger-0.1.4-py3-none-any.whl",
     "build/dist/waveldger-0.1.4.tar.gz",
+    "build/dist/waveledger-0.1.5-py3-none-any.whl",
+    "build/dist/waveledger-0.1.5.tar.gz",
 }
 VENDOR_FILES = {
     "CO.fch", "PhenolDimer.wfn", "Pt_lanl2.wfx", "CDA/COBH3_ORCA/CO.molden",

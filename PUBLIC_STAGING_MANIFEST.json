@@ -2,18 +2,18 @@
   "schema_version": "2.0",
   "status": "SOFTWARE-ONLY RELEASE — PRIVATE DEVELOPMENT REPOSITORY",
   "scope": "Code, tests, small licensed examples, benchmark definitions/summary and build/install metadata only.",
-  "file_count": 101,
-  "total_bytes": 6037742,
+  "file_count": 104,
+  "total_bytes": 6294673,
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 942,
-      "sha256": "f37b7099cc63aa1d64811e37ef00b47d124bec3b4af97482d37d4a2a388921b4"
+      "bytes": 1024,
+      "sha256": "be6ec353b80de78a0d160f913c68e0209e4ed25b687fa1a146a02ecd50637932"
     },
     {
       "path": "CITATION.cff",
       "bytes": 515,
-      "sha256": "c6a81dc73d5478a2151dbdccb8419a40d94ae3e2b9216f906f1d26c4ee1284b5"
+      "sha256": "e1c0608250ef3b1c79e3831aafb3eaf9ce2259fbd025704eb03396c5bfcf9d64"
     },
     {
       "path": "LICENSE",
@@ -22,8 +22,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5792,
-      "sha256": "e96f86e1939d0898118c74d9390cfb15085fae04abf826a97b70f206e9335387"
+      "bytes": 5953,
+      "sha256": "27f223ff7e7768eaf0268ae6bd9b7bd388e22ee3f677c9dc24bf2ed476887be7"
     },
     {
       "path": "benchmark/README.md",
@@ -211,6 +211,16 @@
       "sha256": "743535b5b80fc161899105f4e96e75b0637fdc9590c4c903c03b19c5d50bfea6"
     },
     {
+      "path": "build/dist/waveledger-0.1.5-py3-none-any.whl",
+      "bytes": 112197,
+      "sha256": "2422aab49e4cadb59889d577887c5e98cc018f553bb1c4d75e309f0925baf8f6"
+    },
+    {
+      "path": "build/dist/waveledger-0.1.5.tar.gz",
+      "bytes": 141956,
+      "sha256": "ab486f3130373bbcccadd307a477f12e96f2f3aa9f432a83b9e6aa646b4232a0"
+    },
+    {
       "path": "build/numerical_smoke.py",
       "bytes": 2635,
       "sha256": "fd083a6103d3e0a7e59e6b9fd5b89e319888320bc5d34eabe08aac9c15c4c2b1"
@@ -242,8 +252,8 @@
     },
     {
       "path": "docs/design.md",
-      "bytes": 27830,
-      "sha256": "dbc08715d099e36c964fb9b7565ada1530203817dbc1cb71cbe1ebd425ddc84b"
+      "bytes": 27832,
+      "sha256": "5032af6730ec79a81c3c85941c60848971251ed27070795c0ce6d3adb12031b5"
     },
     {
       "path": "docs/release-notes-v0.1.0.md",
@@ -259,6 +269,11 @@
       "path": "docs/release-notes-v0.1.4.md",
       "bytes": 2206,
       "sha256": "cce6a786552c485e3085465d59329475fa7429e9a49309149b98b29c8c6aca36"
+    },
+    {
+      "path": "docs/release-notes-v0.1.5.md",
+      "bytes": 2019,
+      "sha256": "0349f2aa358ab5ee5d2840da8297d5bcce0fd9a420674be20bcec4e48db4dc1b"
     },
     {
       "path": "docs/release-scope.md",
@@ -287,8 +302,8 @@
     },
     {
       "path": "examples/README.md",
-      "bytes": 2922,
-      "sha256": "085dbc83a5873a50a5d1c4c8eb05600f4de3374d26027afd74dc39212d041b2b"
+      "bytes": 2926,
+      "sha256": "1cab7901262a82119b2d9846fe55bd08b28de531235c47ad270acce408039202"
     },
     {
       "path": "examples/vendor/CDA/COBH3_ORCA/CO.molden",
@@ -337,8 +352,8 @@
     },
     {
       "path": "multiwfn_agent/cli.py",
-      "bytes": 36612,
-      "sha256": "53ad89a16b2eed6899f82444d1f207d76bff3b496df8d4d280ae6f3f13d73540"
+      "bytes": 36614,
+      "sha256": "8e8fab6f62deb39bf34c765bd9f42a8fcc0a43f920044be7fde862844031a10b"
     },
     {
       "path": "multiwfn_agent/guardrails.py",
@@ -352,8 +367,8 @@
     },
     {
       "path": "multiwfn_agent/mcp_server.py",
-      "bytes": 7813,
-      "sha256": "34d267cf1c3d35a3b4e4cd3475d4ae1b6db72d4eee8b2d2af4efa633c3d46df8"
+      "bytes": 7815,
+      "sha256": "6808c608eb7ce80f6ba462213623364aa5ab353619c2d1f4733fd0a06d8e5ac0"
     },
     {
       "path": "multiwfn_agent/parsers.py",
@@ -367,8 +382,8 @@
     },
     {
       "path": "multiwfn_agent/reactivity.py",
-      "bytes": 41668,
-      "sha256": "4468f9edd3be788c05c4f6262458b8fc94917a2c1d20b9a7c0a8b006bcc8b057"
+      "bytes": 41669,
+      "sha256": "fe899155776873ebe37017962965c40b2a591cbd755d250256b898081be3f61c"
     },
     {
       "path": "multiwfn_agent/runner.py",
@@ -377,8 +392,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 919,
-      "sha256": "39f78c9b8b2370be4a783425bef666d6e17ec16c1acfaab00cdbcdc3b373ac49"
+      "bytes": 938,
+      "sha256": "5b011212619e4f9a1cc3fd6e9edd9ca85021b1d7df62d147405010c569528e42"
     },
     {
       "path": "scripts/build_multiwfn.sh",
@@ -392,13 +407,13 @@
     },
     {
       "path": "scripts/run_demo.py",
-      "bytes": 11562,
-      "sha256": "b6c4f85f6c3b93baadbee48f4a500e02969412cd75bd15ec6c2739c7bc08602c"
+      "bytes": 11564,
+      "sha256": "f8e5bbe2ed9979a9026ad6c9231abf85dd4c08f92ea5a79d5398fdcf23d7ccaf"
     },
     {
       "path": "scripts/stage_public_release.py",
-      "bytes": 6040,
-      "sha256": "722e7755cdfd864c37c2fe5687c8b3ba4951e5320d764af654fe89c6e3d6fb02"
+      "bytes": 6166,
+      "sha256": "8e824d26afedd24b84e18131d0d2c589b185c3840bd8ffdd5616b2d42287091c"
     },
     {
       "path": "tests/test_alie.py",
@@ -417,8 +432,8 @@
     },
     {
       "path": "tests/test_cli.py",
-      "bytes": 17901,
-      "sha256": "744b46fa9790a098a040c567bced9d7843b1a97e20cdbdf37cb2d9c53e5bb939"
+      "bytes": 18257,
+      "sha256": "758e0638741d75588ff9b3d3ee0dc3b3737edf9ce914b5d2974cc9be39f1501d"
     },
     {
       "path": "tests/test_guardrails.py",
@@ -432,8 +447,8 @@
     },
     {
       "path": "tests/test_mcp.py",
-      "bytes": 4731,
-      "sha256": "d72a3db36fe16cdf8499c8c0d99cdc768e7b0d01a0ae2564df3a49c3301d7536"
+      "bytes": 4732,
+      "sha256": "66cf26d10758b2912fdb27ed34a3d66ab20fd957d4276991087a804214e885c6"
     },
     {
       "path": "tests/test_parsers.py",
@@ -457,8 +472,8 @@
     },
     {
       "path": "uv.lock",
-      "bytes": 443249,
-      "sha256": "732dbc93ffa917c801ff5d5182b45dc2f7d95a0b037b83fde7bdba26f9040d80"
+      "bytes": 443250,
+      "sha256": "de3785518584826cf693f16ce968521dff03f6f000dfdf4d7b7b83ae53a81faf"
     },
     {
       "path": "verification/fixtures/upstream_logs/README.md",
